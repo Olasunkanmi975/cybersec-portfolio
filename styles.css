@@ -169,10 +169,36 @@ a {
 }
 
 /* ==========================================================================
-   Hero Section
+   Hero Section & Avatar
    ========================================================================== */
 .hero {
-  padding: 72px 0 54px;
+  padding: 68px 0 54px;
+}
+
+.hero-profile-row {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  margin-bottom: 24px;
+}
+
+.avatar-wrapper {
+  position: relative;
+  flex-shrink: 0;
+}
+
+.hero-avatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--border-hover);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.4);
+  transition: var(--transition);
+}
+
+.hero-avatar:hover {
+  border-color: var(--accent-primary);
 }
 
 .status-indicator {
@@ -186,7 +212,6 @@ a {
   color: #34d399;
   font-size: 12.5px;
   font-weight: 500;
-  margin-bottom: 22px;
 }
 
 .status-dot {
@@ -221,7 +246,7 @@ a {
   font-size: 15.5px;
   color: var(--text-secondary);
   line-height: 1.7;
-  max-width: 720px;
+  max-width: 760px;
   margin-bottom: 26px;
 }
 
@@ -266,6 +291,75 @@ a {
   font-weight: 700;
   letter-spacing: -0.02em;
   margin-bottom: 24px;
+}
+
+/* ==========================================================================
+   Experience Timeline
+   ========================================================================== */
+.experience-list {
+  display: flex;
+  flex-direction: column;
+  gap: 20px;
+}
+
+.experience-card {
+  background: var(--bg-surface);
+  border: 1px solid var(--border-subtle);
+  border-radius: 8px;
+  padding: 24px;
+  transition: var(--transition);
+}
+
+.experience-card:hover {
+  border-color: var(--border-hover);
+  background: var(--bg-surface-subtle);
+}
+
+.exp-head {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.exp-title {
+  font-size: 17px;
+  font-weight: 600;
+  color: var(--text-primary);
+}
+
+.exp-meta {
+  font-family: var(--font-mono);
+  font-size: 12.5px;
+  color: var(--accent-primary);
+}
+
+.exp-company {
+  font-size: 14px;
+  font-weight: 500;
+  color: var(--text-secondary);
+  margin-bottom: 12px;
+}
+
+.exp-bullets {
+  list-style: none;
+}
+
+.exp-bullets li {
+  font-size: 13.5px;
+  color: var(--text-secondary);
+  margin-bottom: 6px;
+  position: relative;
+  padding-left: 16px;
+}
+
+.exp-bullets li::before {
+  content: "—";
+  position: absolute;
+  left: 0;
+  color: var(--text-muted);
 }
 
 /* ==========================================================================
@@ -419,6 +513,8 @@ a {
   border: 1px solid var(--border-subtle);
   border-radius: 8px;
   padding: 22px;
+  display: flex;
+  flex-direction: column;
 }
 
 .card-item-title {
@@ -444,6 +540,18 @@ a {
   color: var(--text-muted);
   font-family: var(--font-mono);
   margin-bottom: 6px;
+}
+
+.cred-link {
+  font-size: 12.5px;
+  color: var(--accent-primary);
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  margin-top: 10px;
+}
+.cred-link:hover {
+  text-decoration: underline;
 }
 
 /* ==========================================================================
@@ -530,5 +638,10 @@ a {
   .contact-box {
     flex-direction: column;
     align-items: flex-start;
+  }
+  .hero-profile-row {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
   }
 }

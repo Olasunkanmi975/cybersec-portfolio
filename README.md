@@ -4,7 +4,7 @@
 [![GitHub Repository](https://img.shields.io/badge/GitHub-cybersec--portfolio-181717?style=for-the-badge&logo=github)](https://github.com/Olasunkanmi975/cybersec-portfolio)
 
 > **Executive Portfolio Website & ATS-Optimized Resume**  
-> Abubakar Olasunkanmi Kamarudeen — Final Year Cybersecurity Student at Miva Open University, Software Engineer, and Network Defense Practitioner based in Lagos, Nigeria.
+> Abubakar Olasunkanmi Kamarudeen — Final Year Cybersecurity Student at Miva Open University, AI Engineer, and IT Support Specialist based in Lagos, Nigeria.
 
 🌐 **Live Website**: [https://cybersec-portfolio.vercel.app](https://cybersec-portfolio.vercel.app)  
 📄 **ATS Resume**: [https://cybersec-portfolio.vercel.app/resume.html](https://cybersec-portfolio.vercel.app/resume.html)
@@ -13,8 +13,14 @@
 
 ## 🚀 Key Highlights
 
-- **Executive Engineering Portfolio (`index.html`)**: Clean, minimalist interface presenting project case studies, core competencies, and verified credentials.
+- **Executive Engineering Portfolio (`index.html`)**: Clean, minimalist interface presenting professional experience (AI Engineer & IT Support), project case studies, core competencies, and verified credentials.
 - **ATS-Optimized Resume (`resume.html` & `resume.md`)**: Single/two-page clean layout structured for seamless parsing by Applicant Tracking Systems (Workday, Greenhouse, Lever).
+- **Verified Credentials & Certifications**:
+  - Anthropic: *Introduction to Agent Skills*
+  - Cisco Networking Academy: *Networking Basics* (Verified on Credly)
+  - Cisco Networking Academy: *Introduction to Cybersecurity* (Verified on Credly)
+  - Cisco Networking Academy: *Operating Systems Architecture*
+  - TryHackMe: *Active Practical Cyber Labs*
 - **Practical Security Tools (`/tools`)**: Working Python security scripts included directly in the repository:
   - [Multi-Threaded Port Scanner](tools/port_scanner.py) — Concurrent TCP socket scanning and service banner grabbing.
   - [Cryptographic Hash Verifier](tools/file_cipher.py) — AES-256 and SHA-256 file integrity and tampering detection.
@@ -27,9 +33,11 @@
 
 ```text
 cybersec-portfolio/
-├── index.html            # Main portfolio page (clean executive layout)
+├── index.html            # Main portfolio page with profile portrait
 ├── resume.html           # Print-ready ATS resume
 ├── resume.md             # Plain-text markdown ATS resume
+├── assets/
+│   └── avatar.jpg        # Professional headshot portrait
 ├── styles.css            # Minimalist dark theme styles
 ├── script.js             # Interaction logic & clipboard feedback
 ├── vercel.json           # Vercel deployment & security header rules
@@ -58,3 +66,4 @@ Then visit `http://localhost:3000` in your web browser.
 - **Email**: [kamarudeenabubakar87@gmail.com](mailto:kamarudeenabubakar87@gmail.com)
 - **LinkedIn**: [linkedin.com/in/abubakar-kamarudeen](https://www.linkedin.com/in/abubakar-kamarudeen-91b06038a/)
 - **GitHub**: [github.com/Olasunkanmi975](https://github.com/Olasunkanmi975)
+- **TryHackMe**: [tryhackme.com/p/kamzentertainer](https://tryhackme.com/p/kamzentertainer)
