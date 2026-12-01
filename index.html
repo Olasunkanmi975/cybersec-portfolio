@@ -4,255 +4,514 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Abubakar Olasunkanmi Kamarudeen | Cybersecurity &amp; AI Engineer</title>
-  <meta name="description" content="Portfolio of Abubakar Olasunkanmi Kamarudeen — Cybersecurity Finalist at Miva Open University, AI Engineer, and IT Support Specialist.">
+  <meta name="description" content="Portfolio of Abubakar Olasunkanmi Kamarudeen — Final-Year B.Sc. Cybersecurity Student at Miva Open University, AI Engineer, and IT Support Specialist based in Lagos, Nigeria.">
+  <meta name="theme-color" content="#0A0A0C">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
-  <!-- Navigation -->
-  <header class="site-nav">
-    <div class="container nav-inner">
+  <!-- Atmospheric Obsidian Background Layers -->
+  <canvas id="ambient-canvas" aria-hidden="true"></canvas>
+  <div class="ambient-mesh" aria-hidden="true"></div>
+  <div class="noise-overlay" aria-hidden="true"></div>
+
+  <!-- Floating Glassmorphic Navigation -->
+  <div class="nav-shell">
+    <header class="site-nav" id="site-nav">
       <a href="#top" class="nav-brand">
+        <span class="nav-monogram">AOK</span>
         <span>Abubakar Kamarudeen</span>
-        <span class="nav-brand-code">AOK</span>
       </a>
 
-      <ul class="nav-menu">
-        <li><a href="#about">About</a></li>
-        <li><a href="#experience">Experience</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#credentials">Education &amp; Certs</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
+      <nav aria-label="Primary Navigation">
+        <ul class="nav-menu">
+          <li><a href="#about" data-nav-link="about">About</a></li>
+          <li><a href="#experience" data-nav-link="experience">Experience</a></li>
+          <li><a href="#projects" data-nav-link="projects">Projects</a></li>
+          <li><a href="#skills" data-nav-link="skills">Skills</a></li>
+          <li><a href="#credentials" data-nav-link="credentials">Credentials</a></li>
+          <li><a href="#contact" data-nav-link="contact">Contact</a></li>
+        </ul>
+      </nav>
 
       <div class="nav-actions">
         <a href="resume.html" class="btn btn-secondary btn-sm">
-          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path><polyline points="14 2 14 8 20 8"></polyline><line x1="16" y1="13" x2="8" y2="13"></line><line x1="16" y1="17" x2="8" y2="17"></line><polyline points="10 9 9 9 8 9"></polyline></svg>
-          ATS Resume
+          <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/><polyline points="14 2 14 8 20 8"/><line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/></svg>
+          <span>ATS Resume</span>
         </a>
+        <button class="nav-toggle" id="nav-toggle" aria-label="Toggle navigation menu" aria-expanded="false" aria-controls="mobile-drawer">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true">
+            <line x1="4" y1="7" x2="20" y2="7"/>
+            <line x1="4" y1="12" x2="20" y2="12"/>
+            <line x1="4" y1="17" x2="20" y2="17"/>
+          </svg>
+        </button>
       </div>
+    </header>
+
+    <!-- Mobile Navigation Drawer -->
+    <div class="mobile-drawer" id="mobile-drawer" aria-hidden="true">
+      <ul>
+        <li><a href="#about" data-nav-link="about"><span>About</span><span class="font-mono">01</span></a></li>
+        <li><a href="#experience" data-nav-link="experience"><span>Experience</span><span class="font-mono">02</span></a></li>
+        <li><a href="#projects" data-nav-link="projects"><span>Projects</span><span class="font-mono">03</span></a></li>
+        <li><a href="#skills" data-nav-link="skills"><span>Skills</span><span class="font-mono">04</span></a></li>
+        <li><a href="#credentials" data-nav-link="credentials"><span>Credentials</span><span class="font-mono">05</span></a></li>
+        <li><a href="#contact" data-nav-link="contact"><span>Contact</span><span class="font-mono">06</span></a></li>
+      </ul>
     </div>
-  </header>
+  </div>
 
   <main id="top">
     <!-- Hero Section -->
     <section class="hero" id="about">
       <div class="container">
-        
-        <div class="hero-profile-row">
-          <div class="avatar-wrapper">
-            <img src="assets/avatar.jpg" alt="Abubakar Olasunkanmi Kamarudeen" class="hero-avatar">
+        <div class="hero-grid">
+
+          <!-- Left Editorial Column -->
+          <div class="hero-content" data-reveal>
+            <div class="status-pill">
+              <span class="status-beacon" aria-hidden="true"></span>
+              <span>Available &middot; Cybersecurity &amp; AI Engineering</span>
+            </div>
+
+            <h1 class="hero-display">
+              <span class="name-gradient">Abubakar Olasunkanmi</span><br>
+              Kamarudeen
+            </h1>
+
+            <p class="hero-role">
+              <strong>Cybersecurity Finalist</strong>, <strong>AI Engineer</strong> &amp; <strong>IT Support Specialist</strong> based in Lagos, Nigeria.
+            </p>
+
+            <p class="hero-bio">
+              Final-year B.Sc. Cybersecurity student at Miva Open University with active experience as an AI Engineer and IT Support Specialist. I bridge network defense, practical vulnerability assessment, and intelligent agentic automation to secure infrastructure and engineer dependable systems.
+            </p>
+
+            <div class="hero-cta-row">
+              <a href="resume.html" class="btn btn-primary" data-magnetic>
+                <span>View ATS Resume</span>
+                <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
+              </a>
+              <a href="#projects" class="btn btn-secondary" data-magnetic>
+                <span>Explore Projects</span>
+              </a>
+              <button id="copy-email-btn" type="button" class="btn btn-ghost">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="9" width="13" height="13" rx="2" ry="2"/><path d="M5 15H4a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2v1"/></svg>
+                <span>Copy Email</span>
+              </button>
+            </div>
+
+            <div class="hero-socials">
+              <a href="mailto:kamarudeenabubakar87@gmail.com" class="social-chip">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+                <span>kamarudeenabubakar87@gmail.com</span>
+              </a>
+              <a href="https://github.com/Olasunkanmi975" target="_blank" rel="noopener" class="social-chip">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
+                <span>GitHub</span>
+              </a>
+              <a href="https://www.linkedin.com/in/abubakar-kamarudeen-91b06038a/" target="_blank" rel="noopener" class="social-chip">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
+                <span>LinkedIn</span>
+              </a>
+              <a href="https://tryhackme.com/p/kamzentertainer" target="_blank" rel="noopener" class="social-chip">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 2L2 7l10 5 10-5-10-5z"/><path d="M2 17l10 5 10-5"/><path d="M2 12l10 5 10-5"/></svg>
+                <span>TryHackMe</span>
+              </a>
+            </div>
           </div>
-          <div class="status-indicator">
-            <span class="status-dot"></span>
-            <span>Open to AI Engineering &amp; Cybersecurity Roles</span>
+
+          <!-- Right Bespoke Visual Centerpiece -->
+          <div class="hero-visual" data-reveal data-reveal-delay="1">
+            <div class="architecture-stage spotlight-card">
+              <!-- Bespoke Geometric Topology SVG Backdrop -->
+              <svg class="stage-svg-backdrop" viewBox="0 0 400 424" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <defs>
+                  <pattern id="hero-micro-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+                    <path d="M 24 0 L 0 0 0 24" fill="none" stroke="rgba(255,255,255,0.035)" stroke-width="1"/>
+                  </pattern>
+                  <radialGradient id="stage-glow" cx="50%" cy="46%" r="55%">
+                    <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.16"/>
+                    <stop offset="65%" stop-color="#818CF8" stop-opacity="0.04"/>
+                    <stop offset="100%" stop-color="#0A0A0C" stop-opacity="0"/>
+                  </radialGradient>
+                </defs>
+                <rect width="400" height="424" fill="url(#hero-micro-grid)"/>
+                <rect width="400" height="424" fill="url(#stage-glow)"/>
+                <!-- Architectural Signal Curves -->
+                <path d="M -20 110 C 80 110, 110 185, 200 185 C 290 185, 320 120, 420 120" stroke="rgba(56,189,248,0.16)" stroke-width="1" stroke-dasharray="4 5"/>
+                <path d="M -20 265 C 95 265, 115 205, 200 205 C 285 205, 315 270, 420 270" stroke="rgba(16,185,129,0.14)" stroke-width="1"/>
+                <!-- Corner Calibration Marks -->
+                <path d="M 14 28 V 14 H 28" stroke="rgba(255,255,255,0.22)" stroke-width="1.2"/>
+                <path d="M 386 28 V 14 H 372" stroke="rgba(255,255,255,0.22)" stroke-width="1.2"/>
+                <path d="M 14 396 V 410 H 28" stroke="rgba(255,255,255,0.15)" stroke-width="1.2"/>
+                <path d="M 386 396 V 410 H 372" stroke="rgba(255,255,255,0.15)" stroke-width="1.2"/>
+              </svg>
+
+              <div class="stage-top-bar">
+                <span class="stage-top-badge">
+                  <svg width="10" height="10" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+                  SEC / AI PROFILE
+                </span>
+              </div>
+
+              <!-- Portrait Core with Precision Orbital Rings -->
+              <div class="stage-portrait-core">
+                <svg class="portrait-ring-svg" viewBox="0 0 240 240" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                  <g class="orbit-slow">
+                    <circle cx="120" cy="120" r="108" stroke="rgba(56,189,248,0.22)" stroke-width="1" stroke-dasharray="3 7"/>
+                    <circle cx="120" cy="12" r="3.5" fill="#38BDF8"/>
+                    <circle cx="228" cy="120" r="2.5" fill="#10B981"/>
+                  </g>
+                  <g class="orbit-reverse">
+                    <circle cx="120" cy="120" r="95" stroke="rgba(255,255,255,0.1)" stroke-width="1" stroke-dasharray="28 16"/>
+                    <circle cx="25" cy="120" r="2.5" fill="#818CF8"/>
+                  </g>
+                </svg>
+
+                <div class="portrait-frame">
+                  <img src="assets/avatar.jpg" alt="Abubakar Olasunkanmi Kamarudeen" class="portrait-img">
+                </div>
+              </div>
+
+              <!-- Factual Identity Specs -->
+              <div class="stage-telemetry-grid">
+                <div class="telemetry-cell">
+                  <div class="telemetry-label">Education</div>
+                  <div class="telemetry-val">B.Sc. CyberSec &rsquo;26</div>
+                </div>
+                <div class="telemetry-cell">
+                  <div class="telemetry-label">Current Role</div>
+                  <div class="telemetry-val">AI Eng &amp; IT Support</div>
+                </div>
+                <div class="telemetry-cell">
+                  <div class="telemetry-label">Location</div>
+                  <div class="telemetry-val">Lagos, Nigeria</div>
+                </div>
+                <div class="telemetry-cell">
+                  <div class="telemetry-label">Credentials</div>
+                  <div class="telemetry-val">Cisco &middot; Anthropic</div>
+                </div>
+              </div>
+            </div>
           </div>
+
         </div>
-
-        <h1 class="hero-name">Abubakar Olasunkanmi Kamarudeen</h1>
-        <p class="hero-role">
-          <strong>Cybersecurity Finalist</strong>, <strong>AI Engineer</strong> &amp; <strong>IT Support Specialist</strong> based in Lagos, Nigeria.
-        </p>
-
-        <p class="hero-bio">
-          Final-year B.Sc. Cybersecurity student at Miva Open University with active professional experience as an AI Engineer and IT Support Specialist. I bridge network defense, practical vulnerability assessment, and intelligent agentic automation to secure systems and build robust digital tools.
-        </p>
-
-        <div class="hero-links">
-          <a href="mailto:kamarudeenabubakar87@gmail.com" class="link-item">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path><polyline points="22,6 12,13 2,6"></polyline></svg>
-            kamarudeenabubakar87@gmail.com
-          </a>
-          <span style="color: var(--border-subtle);">&bull;</span>
-          <a href="https://github.com/Olasunkanmi975" target="_blank" rel="noopener" class="link-item">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M12 0c-6.626 0-12 5.373-12 12 0 5.302 3.438 9.8 8.207 11.387.599.111.793-.261.793-.577v-2.234c-3.338.726-4.033-1.416-4.033-1.416-.546-1.387-1.333-1.756-1.333-1.756-1.089-.745.083-.729.083-.729 1.205.084 1.839 1.237 1.839 1.237 1.07 1.834 2.807 1.304 3.492.997.107-.775.418-1.305.762-1.604-2.665-.305-5.467-1.334-5.467-5.931 0-1.311.469-2.381 1.236-3.221-.124-.303-.535-1.524.117-3.176 0 0 1.008-.322 3.301 1.23.957-.266 1.983-.399 3.003-.404 1.02.005 2.047.138 3.006.404 2.291-1.552 3.297-1.23 3.297-1.23.653 1.653.242 2.874.118 3.176.77.84 1.235 1.911 1.235 3.221 0 4.609-2.807 5.624-5.479 5.921.43.372.823 1.102.823 2.222v3.293c0 .319.192.694.801.576 4.765-1.589 8.199-6.086 8.199-11.386 0-6.627-5.373-12-12-12z"/></svg>
-            GitHub
-          </a>
-          <span style="color: var(--border-subtle);">&bull;</span>
-          <a href="https://www.linkedin.com/in/abubakar-kamarudeen-91b06038a/" target="_blank" rel="noopener" class="link-item">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="currentColor"><path d="M19 0h-14c-2.761 0-5 2.239-5 5v14c0 2.761 2.239 5 5 5h14c2.762 0 5-2.239 5-5v-14c0-2.761-2.238-5-5-5zm-11 19h-3v-11h3v11zm-1.5-12.268c-.966 0-1.75-.79-1.75-1.764s.784-1.764 1.75-1.764 1.75.79 1.75 1.764-.783 1.764-1.75 1.764zm13.5 12.268h-3v-5.604c0-3.368-4-3.113-4 0v5.604h-3v-11h3v1.765c1.396-2.586 7-2.777 7 2.476v6.759z"/></svg>
-            LinkedIn
-          </a>
-          <span style="color: var(--border-subtle);">&bull;</span>
-          <a href="https://tryhackme.com/p/kamzentertainer" target="_blank" rel="noopener" class="link-item">
-            <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 2L2 7l10 5 10-5-10-5zM2 17l10 5 10-5M2 12l10 5 10-5"/></svg>
-            TryHackMe
-          </a>
-        </div>
-
-        <div style="margin-top: 28px; display: flex; gap: 12px; flex-wrap: wrap;">
-          <a href="resume.html" class="btn btn-primary">
-            View ATS Resume &rarr;
-          </a>
-          <a href="#projects" class="btn btn-secondary">
-            Browse Projects
-          </a>
-          <button id="copy-email-btn" class="btn btn-secondary">
-            Copy Email
-          </button>
-        </div>
-
       </div>
     </section>
 
-    <!-- Professional Experience Section -->
+    <div class="section-divider"></div>
+
+    <!-- Experience Section -->
     <section class="section-block" id="experience">
       <div class="container">
-        <div class="section-label">Career History</div>
-        <h2 class="section-heading">Professional Experience</h2>
+        <div class="section-header" data-reveal>
+          <div>
+            <div class="section-eyebrow">01 &middot; Career History</div>
+            <h2 class="section-title">Professional Experience</h2>
+          </div>
+          <p class="section-subtitle">
+            Combining hands-on autonomous AI engineering with frontline enterprise IT operations and security hygiene.
+          </p>
+        </div>
 
-        <div class="experience-list">
-          
-          <!-- Role 1: AI Engineer -->
-          <article class="experience-card">
-            <div class="exp-head">
-              <h3 class="exp-title">AI Engineer</h3>
-              <span class="exp-meta">Present / Ongoing</span>
+        <div class="timeline-grid">
+          <!-- Role 1 -->
+          <article class="experience-card spotlight-card" data-reveal>
+            <div class="exp-top">
+              <div class="exp-icon" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"/><path d="M18 14a6 6 0 0 1-12 0"/><line x1="12" y1="20" x2="12" y2="22"/><line x1="4" y1="12" x2="2" y2="12"/><line x1="22" y1="12" x2="20" y2="12"/></svg>
+              </div>
+              <span class="exp-period">Present / Ongoing</span>
             </div>
-            <div class="exp-company">Autonomous Systems &amp; Agent Engineering</div>
+            <div>
+              <h3 class="exp-title">AI Engineer</h3>
+              <div class="exp-company">Autonomous Systems &amp; Agent Engineering</div>
+            </div>
             <ul class="exp-bullets">
               <li>Architecting and evaluating agentic AI workflows, tool augmentation, and task orchestration pipelines.</li>
               <li>Implementing Python-driven integration scripts to automate multi-step diagnostic and data-processing tasks.</li>
-              <li>Certified in Anthropic's <em>Introduction to Agent Skills</em>, applying best practices for robust prompting and context design.</li>
+              <li>Certified in Anthropic&rsquo;s <em>Introduction to Agent Skills</em>, applying best practices for robust prompting and context design.</li>
             </ul>
           </article>
 
-          <!-- Role 2: IT Support -->
-          <article class="experience-card">
-            <div class="exp-head">
-              <h3 class="exp-title">IT Support Specialist</h3>
-              <span class="exp-meta">Technical Operations</span>
+          <!-- Role 2 -->
+          <article class="experience-card spotlight-card" data-reveal data-reveal-delay="1">
+            <div class="exp-top">
+              <div class="exp-icon emerald" aria-hidden="true">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+              </div>
+              <span class="exp-period">Technical Operations</span>
             </div>
-            <div class="exp-company">Enterprise IT &amp; Infrastructure Support</div>
+            <div>
+              <h3 class="exp-title">IT Support Specialist</h3>
+              <div class="exp-company">Enterprise IT &amp; Infrastructure Support</div>
+            </div>
             <ul class="exp-bullets">
               <li>Troubleshooting workstation hardware, operating system anomalies (Linux &amp; Windows), and client connectivity issues.</li>
               <li>Configuring local network peripherals, DHCP reservations, DNS settings, and verifying router/switch access controls.</li>
               <li>Enforcing security hygiene, account access privileges, and routine data integrity verification.</li>
             </ul>
           </article>
-
         </div>
       </div>
     </section>
 
-    <!-- Projects Section -->
+    <div class="section-divider"></div>
+
+    <!-- Asymmetrical Bento Projects Showcase -->
     <section class="section-block" id="projects">
       <div class="container">
-        <div class="section-label">Engineering &amp; Security Projects</div>
-        <h2 class="section-heading">Featured Technical Work</h2>
+        <div class="section-header" data-reveal>
+          <div>
+            <div class="section-eyebrow">02 &middot; Selected Engineering</div>
+            <h2 class="section-title">Featured Security &amp; Tooling Work</h2>
+          </div>
+          <p class="section-subtitle">
+            Python defensive utilities, RFC-compliant packet inspection, cryptographic integrity tools, and offensive security labs.
+          </p>
+        </div>
 
-        <div class="project-list">
-          
-          <!-- Project 1 -->
-          <article class="project-item">
-            <div class="project-head">
-              <h3 class="project-title">Network Traffic &amp; Packet Inspection Utility</h3>
-              <span class="tech-tag">Security Analysis</span>
+        <div class="bento-grid">
+
+          <!-- Project 1: Featured 7-Column Bento Card -->
+          <article class="bento-card bento-span-7 spotlight-card" data-reveal>
+            <div class="bento-visual">
+              <span class="bento-badge-float">Security Analysis &middot; RFC 791</span>
+              <!-- Bespoke Inline SVG: IPv4 Packet Header Dissector -->
+              <svg viewBox="0 0 600 188" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <defs>
+                  <linearGradient id="pkt-grad" x1="0" y1="0" x2="600" y2="188" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+                    <stop offset="100%" stop-color="#0A0A0C" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <rect width="600" height="188" fill="url(#pkt-grad)"/>
+                <!-- Packet Frame Grid -->
+                <g stroke="rgba(255,255,255,0.1)" stroke-width="1">
+                  <rect x="44" y="54" width="76" height="44" rx="6" fill="rgba(56,189,248,0.08)" stroke="rgba(56,189,248,0.38)"/>
+                  <rect x="128" y="54" width="68" height="44" rx="6" fill="rgba(255,255,255,0.03)"/>
+                  <rect x="204" y="54" width="84" height="44" rx="6" fill="rgba(16,185,129,0.08)" stroke="rgba(16,185,129,0.35)"/>
+                  <rect x="296" y="54" width="122" height="44" rx="6" fill="rgba(255,255,255,0.03)"/>
+                  <rect x="426" y="54" width="130" height="44" rx="6" fill="rgba(129,140,248,0.08)" stroke="rgba(129,140,248,0.35)"/>
+                </g>
+                <!-- Header Labels -->
+                <g fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">
+                  <text x="56" y="72" fill="#38BDF8">VER / IHL</text>
+                  <text x="56" y="88" fill="#F8FAFC">0x45 (20B)</text>
+                  <text x="140" y="72">TTL</text>
+                  <text x="140" y="88" fill="#F8FAFC">64 HOPS</text>
+                  <text x="216" y="72" fill="#34D399">PROTO</text>
+                  <text x="216" y="88" fill="#F8FAFC">TCP (06)</text>
+                  <text x="308" y="72">SRC_ADDR</text>
+                  <text x="308" y="88" fill="#F8FAFC">192.168.1.100</text>
+                  <text x="438" y="72" fill="#A5B4FC">DST_ADDR</text>
+                  <text x="438" y="88" fill="#F8FAFC">8.8.8.8:443</text>
+                </g>
+                <!-- Live Signal Waveform -->
+                <path d="M 44 142 L 110 142 L 130 124 L 146 154 L 166 132 L 184 142 L 290 142 L 308 122 L 326 156 L 344 134 L 364 142 L 556 142" stroke="#38BDF8" stroke-width="1.5" stroke-opacity="0.65"/>
+                <circle cx="130" cy="124" r="3" fill="#38BDF8"/>
+                <circle cx="308" cy="122" r="3" fill="#34D399"/>
+                <circle cx="492" cy="142" r="2.5" fill="#A5B4FC"/>
+              </svg>
             </div>
-            <p class="project-tagline">
-              A real-time network traffic capture and diagnostic engine built with Python and Scapy, designed to dissect TCP, UDP, and ICMP headers and flag suspicious packet patterns.
-            </p>
-            <ul class="project-points">
-              <li>Sniffs live network packets across interfaces and decodes protocol headers according to RFC standards.</li>
-              <li>Identifies anomalous payloads, port scan attempts, and unencrypted transmission risks.</li>
-              <li>Exports standard PCAP streams for cross-analysis and forensics within Wireshark.</li>
-            </ul>
-            <div class="tag-cloud">
-              <span class="tech-tag">Python</span>
-              <span class="tech-tag">Wireshark</span>
-              <span class="tech-tag">Scapy</span>
-              <span class="tech-tag">Linux</span>
-              <span class="tech-tag">TCP/IP</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/Olasunkanmi975/cybersec-portfolio/blob/main/tools/packet_inspector.py" target="_blank" rel="noopener">
-                View Source on GitHub &rarr;
-              </a>
+
+            <div class="bento-body">
+              <h3 class="bento-title">Network Traffic &amp; Packet Inspection Utility</h3>
+              <p class="bento-desc">
+                A real-time network traffic capture and diagnostic engine built with Python and Scapy, designed to dissect TCP, UDP, and ICMP headers and flag suspicious packet patterns.
+              </p>
+              <ul class="bento-points">
+                <li>Sniffs live network packets across interfaces and decodes protocol headers according to RFC standards.</li>
+                <li>Identifies anomalous payloads, port scan attempts, and unencrypted transmission risks.</li>
+                <li>Exports standard PCAP streams for cross-analysis and forensics within Wireshark.</li>
+              </ul>
+
+              <div class="bento-footer">
+                <div class="tag-cloud">
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">Wireshark</span>
+                  <span class="tech-tag">Scapy</span>
+                  <span class="tech-tag">Linux</span>
+                  <span class="tech-tag">TCP/IP</span>
+                </div>
+                <a href="https://github.com/Olasunkanmi975/cybersec-portfolio/blob/main/tools/packet_inspector.py" target="_blank" rel="noopener" class="bento-link">
+                  <span>View Source on GitHub</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                </a>
+              </div>
             </div>
           </article>
 
-          <!-- Project 2 -->
-          <article class="project-item">
-            <div class="project-head">
-              <h3 class="project-title">Cryptographic File Integrity &amp; Hashing CLI</h3>
-              <span class="tech-tag">Cryptography &amp; Tooling</span>
+          <!-- Project 2: 5-Column Bento Card -->
+          <article class="bento-card bento-span-5 spotlight-card" data-reveal data-reveal-delay="1">
+            <div class="bento-visual">
+              <span class="bento-badge-float">Cryptography &middot; SHA-256</span>
+              <!-- Bespoke Inline SVG: Cryptographic Block & Hash Lattice -->
+              <svg viewBox="0 0 420 188" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <defs>
+                  <radialGradient id="crypto-glow" cx="50%" cy="55%" r="50%">
+                    <stop offset="0%" stop-color="#10B981" stop-opacity="0.2"/>
+                    <stop offset="100%" stop-color="#0A0A0C" stop-opacity="0"/>
+                  </radialGradient>
+                </defs>
+                <rect width="420" height="188" fill="url(#crypto-glow)"/>
+                <!-- Connecting Merkle Edges -->
+                <path d="M 110 132 L 210 82 L 310 132" stroke="rgba(16,185,129,0.35)" stroke-width="1.2"/>
+                <path d="M 110 132 H 310" stroke="rgba(255,255,255,0.08)" stroke-width="1" stroke-dasharray="3 4"/>
+                <!-- Central Cipher Shield -->
+                <rect x="176" y="48" width="68" height="68" rx="14" fill="rgba(16,185,129,0.1)" stroke="rgba(16,185,129,0.45)" stroke-width="1.2"/>
+                <rect x="197" y="79" width="26" height="20" rx="4" stroke="#34D399" stroke-width="1.6"/>
+                <path d="M 203 79 V 72 C 203 68.1 206.1 65 210 65 C 213.9 65 217 68.1 217 72 V 79" stroke="#34D399" stroke-width="1.6"/>
+                <!-- Leaf Hash Nodes -->
+                <rect x="52" y="124" width="116" height="28" rx="6" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.12)"/>
+                <text x="66" y="142" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">AES-256-CBC</text>
+                <rect x="252" y="124" width="116" height="28" rx="6" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.12)"/>
+                <text x="266" y="142" fill="#34D399" font-family="JetBrains Mono, monospace" font-size="10">HASH: VERIFIED</text>
+              </svg>
             </div>
-            <p class="project-tagline">
-              Command-line cryptographic utility implementing AES-256 symmetric encryption and SHA-256 integrity verification to safeguard sensitive documents and detect data tampering.
-            </p>
-            <ul class="project-points">
-              <li>Uses PBKDF2 key derivation with cryptographically secure random salting against rainbow table attacks.</li>
-              <li>Performs chunked SHA-256 hashing to reliably audit large files with zero memory exhaustion.</li>
-              <li>Provides clear return status codes for automated security pipeline verification.</li>
-            </ul>
-            <div class="tag-cloud">
-              <span class="tech-tag">Python</span>
-              <span class="tech-tag">Cryptography (AES-256)</span>
-              <span class="tech-tag">SHA-256</span>
-              <span class="tech-tag">Hashlib</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/Olasunkanmi975/cybersec-portfolio/blob/main/tools/file_cipher.py" target="_blank" rel="noopener">
-                View Source on GitHub &rarr;
-              </a>
+
+            <div class="bento-body">
+              <h3 class="bento-title">Cryptographic File Integrity &amp; Hashing CLI</h3>
+              <p class="bento-desc">
+                Command-line cryptographic utility implementing AES-256 symmetric encryption and SHA-256 integrity verification to safeguard sensitive documents and detect data tampering.
+              </p>
+              <ul class="bento-points">
+                <li>Uses PBKDF2 key derivation with cryptographically secure random salting against rainbow table attacks.</li>
+                <li>Performs chunked SHA-256 hashing to reliably audit large files with zero memory exhaustion.</li>
+                <li>Provides clear return status codes for automated security pipeline verification.</li>
+              </ul>
+
+              <div class="bento-footer">
+                <div class="tag-cloud">
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">Cryptography (AES-256)</span>
+                  <span class="tech-tag">SHA-256</span>
+                  <span class="tech-tag">Hashlib</span>
+                </div>
+                <a href="https://github.com/Olasunkanmi975/cybersec-portfolio/blob/main/tools/file_cipher.py" target="_blank" rel="noopener" class="bento-link">
+                  <span>View Source on GitHub</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                </a>
+              </div>
             </div>
           </article>
 
-          <!-- Project 3 -->
-          <article class="project-item">
-            <div class="project-head">
-              <h3 class="project-title">Multi-Threaded Port Scanner &amp; Banner Grabber</h3>
-              <span class="tech-tag">Network Defense</span>
+          <!-- Project 3: 5-Column Bento Card -->
+          <article class="bento-card bento-span-5 spotlight-card" data-reveal>
+            <div class="bento-visual">
+              <span class="bento-badge-float">Network Defense &middot; Sockets</span>
+              <!-- Bespoke Inline SVG: Radar Port Sweep -->
+              <svg viewBox="0 0 420 188" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <defs>
+                  <linearGradient id="radar-sweep" x1="210" y1="108" x2="310" y2="40" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.34"/>
+                    <stop offset="100%" stop-color="#38BDF8" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <!-- Concentric Radar Circles -->
+                <circle cx="210" cy="108" r="28" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+                <circle cx="210" cy="108" r="56" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+                <circle cx="210" cy="108" r="84" stroke="rgba(56,189,248,0.16)" stroke-width="1" stroke-dasharray="4 4"/>
+                <line x1="115" y1="108" x2="305" y2="108" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+                <line x1="210" y1="20" x2="210" y2="188" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+                <!-- Sweep Cone -->
+                <path d="M 210 108 L 288 76 A 84 84 0 0 0 210 24 Z" fill="url(#radar-sweep)"/>
+                <!-- Open Port Ping Markers -->
+                <circle cx="246" cy="70" r="4" fill="#38BDF8"/>
+                <text x="256" y="73" fill="#F8FAFC" font-family="JetBrains Mono, monospace" font-size="10">:443 HTTPS</text>
+                <circle cx="164" cy="84" r="3.5" fill="#34D399"/>
+                <text x="108" y="87" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">:22 SSH</text>
+                <circle cx="258" cy="134" r="3.5" fill="#A5B4FC"/>
+                <text x="268" y="138" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">:80 HTTP</text>
+              </svg>
             </div>
-            <p class="project-tagline">
-              High-throughput asynchronous socket utility that probes network subnets for exposed ports and queries service banners to discover unpatched software versions.
-            </p>
-            <ul class="project-points">
-              <li>Employs concurrent thread pool execution to scan 1,000+ ports across target hosts in seconds.</li>
-              <li>Implements service fingerprinting on common ports (SSH, HTTP, FTP, MySQL, RDP).</li>
-              <li>Outputs structured findings with timestamps and machine-readable audit reports.</li>
-            </ul>
-            <div class="tag-cloud">
-              <span class="tech-tag">Python</span>
-              <span class="tech-tag">Sockets API</span>
-              <span class="tech-tag">Concurrency</span>
-              <span class="tech-tag">Network Auditing</span>
-            </div>
-            <div class="project-links">
-              <a href="https://github.com/Olasunkanmi975/cybersec-portfolio/blob/main/tools/port_scanner.py" target="_blank" rel="noopener">
-                View Source on GitHub &rarr;
-              </a>
+
+            <div class="bento-body">
+              <h3 class="bento-title">Multi-Threaded Port Scanner &amp; Banner Grabber</h3>
+              <p class="bento-desc">
+                High-throughput asynchronous socket utility that probes network subnets for exposed ports and queries service banners to discover unpatched software versions.
+              </p>
+              <ul class="bento-points">
+                <li>Employs concurrent thread pool execution to scan 1,000+ ports across target hosts in seconds.</li>
+                <li>Implements service fingerprinting on common ports (SSH, HTTP, FTP, MySQL, RDP).</li>
+                <li>Outputs structured findings with timestamps and machine-readable audit reports.</li>
+              </ul>
+
+              <div class="bento-footer">
+                <div class="tag-cloud">
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">Sockets API</span>
+                  <span class="tech-tag">Concurrency</span>
+                  <span class="tech-tag">Network Auditing</span>
+                </div>
+                <a href="https://github.com/Olasunkanmi975/cybersec-portfolio/blob/main/tools/port_scanner.py" target="_blank" rel="noopener" class="bento-link">
+                  <span>View Source on GitHub</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                </a>
+              </div>
             </div>
           </article>
 
-          <!-- Project 4 -->
-          <article class="project-item">
-            <div class="project-head">
-              <h3 class="project-title">Hands-On Web Security &amp; Exploitation Labs</h3>
-              <span class="tech-tag">TryHackMe Practice</span>
+          <!-- Project 4: Featured 7-Column Bento Card -->
+          <article class="bento-card bento-span-7 spotlight-card" data-reveal data-reveal-delay="1">
+            <div class="bento-visual">
+              <span class="bento-badge-float">TryHackMe &middot; OWASP Top 10</span>
+              <!-- Bespoke Inline SVG: HTTP Proxy & Vulnerability Inspection Flow -->
+              <svg viewBox="0 0 600 188" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <defs>
+                  <linearGradient id="owasp-grad" x1="0" y1="0" x2="600" y2="188" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#818CF8" stop-opacity="0.16"/>
+                    <stop offset="100%" stop-color="#0A0A0C" stop-opacity="0"/>
+                  </linearGradient>
+                </defs>
+                <rect width="600" height="188" fill="url(#owasp-grad)"/>
+                <!-- Flow Connections -->
+                <path d="M 164 98 H 236" stroke="rgba(56,189,248,0.5)" stroke-width="1.4" stroke-dasharray="4 4"/>
+                <path d="M 364 98 H 436" stroke="rgba(16,185,129,0.5)" stroke-width="1.4"/>
+                <!-- Node 1: HTTP Request -->
+                <rect x="44" y="64" width="120" height="68" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.12)"/>
+                <text x="58" y="88" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">HTTP / REQUEST</text>
+                <text x="58" y="108" fill="#F8FAFC" font-family="JetBrains Mono, monospace" font-size="11">SQLi · XSS</text>
+                <!-- Node 2: Burp Proxy Intercept -->
+                <rect x="236" y="56" width="128" height="84" rx="12" fill="rgba(129,140,248,0.12)" stroke="rgba(129,140,248,0.45)"/>
+                <text x="252" y="82" fill="#A5B4FC" font-family="JetBrains Mono, monospace" font-size="10">PROXY AUDIT</text>
+                <text x="252" y="102" fill="#F8FAFC" font-family="JetBrains Mono, monospace" font-size="11">Burp Suite</text>
+                <text x="252" y="122" fill="#34D399" font-family="JetBrains Mono, monospace" font-size="10">INTERCEPT: ON</text>
+                <!-- Node 3: Hardened Target -->
+                <rect x="436" y="64" width="120" height="68" rx="10" fill="rgba(16,185,129,0.08)" stroke="rgba(16,185,129,0.35)"/>
+                <text x="450" y="88" fill="#34D399" font-family="JetBrains Mono, monospace" font-size="10">REMEDIATION</text>
+                <text x="450" y="108" fill="#F8FAFC" font-family="JetBrains Mono, monospace" font-size="11">OWASP Controls</text>
+              </svg>
             </div>
-            <p class="project-tagline">
-              Practical security assessments conducted in controlled sandbox environments, focusing on the identification and remediation of OWASP Top 10 web application vulnerabilities.
-            </p>
-            <ul class="project-points">
-              <li>Executed guided penetration testing exercises targeting SQL Injection, XSS, and Broken Access Control.</li>
-              <li>Analyzed HTTP requests and response headers using Burp Suite proxy inspection.</li>
-              <li>Authored remediation documentation proposing input validation and secure architectural controls.</li>
-            </ul>
-            <div class="tag-cloud">
-              <span class="tech-tag">TryHackMe</span>
-              <span class="tech-tag">Burp Suite</span>
-              <span class="tech-tag">OWASP Top 10</span>
-              <span class="tech-tag">Kali Linux</span>
-            </div>
-            <div class="project-links">
-              <a href="https://tryhackme.com/p/kamzentertainer" target="_blank" rel="noopener">
-                View TryHackMe Profile &rarr;
-              </a>
+
+            <div class="bento-body">
+              <h3 class="bento-title">Hands-On Web Security &amp; Exploitation Labs</h3>
+              <p class="bento-desc">
+                Practical security assessments conducted in controlled sandbox environments, focusing on the identification and remediation of OWASP Top 10 web application vulnerabilities.
+              </p>
+              <ul class="bento-points">
+                <li>Executed guided penetration testing exercises targeting SQL Injection, XSS, and Broken Access Control.</li>
+                <li>Analyzed HTTP requests and response headers using Burp Suite proxy inspection.</li>
+                <li>Authored remediation documentation proposing input validation and secure architectural controls.</li>
+              </ul>
+
+              <div class="bento-footer">
+                <div class="tag-cloud">
+                  <span class="tech-tag">TryHackMe</span>
+                  <span class="tech-tag">Burp Suite</span>
+                  <span class="tech-tag">OWASP Top 10</span>
+                  <span class="tech-tag">Kali Linux</span>
+                </div>
+                <a href="https://tryhackme.com/p/kamzentertainer" target="_blank" rel="noopener" class="bento-link">
+                  <span>View TryHackMe Profile</span>
+                  <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                </a>
+              </div>
             </div>
           </article>
 
@@ -260,17 +519,34 @@
       </div>
     </section>
 
-    <!-- Skills Section -->
+    <div class="section-divider"></div>
+
+    <!-- Skills Matrix Section -->
     <section class="section-block" id="skills">
       <div class="container">
-        <div class="section-label">Core Competencies</div>
-        <h2 class="section-heading">Technical Capabilities</h2>
+        <div class="section-header" data-reveal>
+          <div>
+            <div class="section-eyebrow">03 &middot; Core Competencies</div>
+            <h2 class="section-title">Technical Capabilities</h2>
+          </div>
+          <p class="section-subtitle">
+            Structured tooling across offensive/defensive security analysis, AI agent systems, and Linux infrastructure.
+          </p>
+        </div>
 
-        <div class="skills-container">
-          
-          <div class="skill-group">
-            <h3 class="skill-group-title">Cybersecurity &amp; Analysis</h3>
-            <div class="skill-items">
+        <div class="skills-grid">
+          <!-- Domain 1 -->
+          <div class="skill-card spotlight-card" data-reveal>
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+              </div>
+              <div>
+                <div class="skill-card-index">DOMAIN 01</div>
+                <h3 class="skill-card-title">Cybersecurity &amp; Analysis</h3>
+              </div>
+            </div>
+            <div class="skill-pills">
               <span class="skill-pill">Wireshark</span>
               <span class="skill-pill">Packet Analysis</span>
               <span class="skill-pill">OWASP Top 10</span>
@@ -281,9 +557,18 @@
             </div>
           </div>
 
-          <div class="skill-group">
-            <h3 class="skill-group-title">Programming &amp; AI Engineering</h3>
-            <div class="skill-items">
+          <!-- Domain 2 -->
+          <div class="skill-card spotlight-card" data-reveal data-reveal-delay="1">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+              </div>
+              <div>
+                <div class="skill-card-index">DOMAIN 02</div>
+                <h3 class="skill-card-title">Programming &amp; AI Engineering</h3>
+              </div>
+            </div>
+            <div class="skill-pills">
               <span class="skill-pill">Python</span>
               <span class="skill-pill">AI Agents &amp; Skills</span>
               <span class="skill-pill">Bash &amp; Shell Scripting</span>
@@ -294,9 +579,18 @@
             </div>
           </div>
 
-          <div class="skill-group">
-            <h3 class="skill-group-title">Systems &amp; IT Infrastructure</h3>
-            <div class="skill-items">
+          <!-- Domain 3 -->
+          <div class="skill-card spotlight-card" data-reveal data-reveal-delay="2">
+            <div class="skill-card-head">
+              <div class="skill-icon" aria-hidden="true">
+                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="2" width="20" height="8" rx="2" ry="2"/><rect x="2" y="14" width="20" height="8" rx="2" ry="2"/><line x1="6" y1="6" x2="6.01" y2="6"/><line x1="6" y1="18" x2="6.01" y2="18"/></svg>
+              </div>
+              <div>
+                <div class="skill-card-index">DOMAIN 03</div>
+                <h3 class="skill-card-title">Systems &amp; IT Infrastructure</h3>
+              </div>
+            </div>
+            <div class="skill-pills">
               <span class="skill-pill">Linux (Kali, Ubuntu, Debian)</span>
               <span class="skill-pill">IT Support &amp; Troubleshooting</span>
               <span class="skill-pill">Docker Containers</span>
@@ -305,83 +599,135 @@
               <span class="skill-pill">DNS / DHCP Configuration</span>
             </div>
           </div>
-
         </div>
       </div>
     </section>
 
-    <!-- Education & Certifications -->
+    <div class="section-divider"></div>
+
+    <!-- Education & Verified Certifications -->
     <section class="section-block" id="credentials">
       <div class="container">
-        <div class="section-label">Background &amp; Credentials</div>
-        <h2 class="section-heading">Education &amp; Verified Certifications</h2>
-
-        <div class="two-col-grid">
-          
-          <!-- Education Card -->
-          <div class="card-item">
-            <div class="timeline-meta">2022 &mdash; 2026 (FINAL YEAR)</div>
-            <h3 class="card-item-title">Miva Open University</h3>
-            <div class="card-item-subtitle">Bachelor of Science (B.Sc.) in Cybersecurity</div>
-            <p class="card-item-desc">
-              Rigorous curriculum focusing on network defense architectures, cryptography, operating systems internals, systems programming, and information security standards.
-            </p>
+        <div class="section-header" data-reveal>
+          <div>
+            <div class="section-eyebrow">04 &middot; Academic &amp; Verified Proof</div>
+            <h2 class="section-title">Education &amp; Certifications</h2>
           </div>
+          <p class="section-subtitle">
+            Academic grounding in cybersecurity paired with independently verifiable credentials from Cisco and Anthropic.
+          </p>
+        </div>
 
-          <!-- Anthropic Credential -->
-          <div class="card-item">
-            <div class="timeline-meta">ANTHROPIC CERTIFICATION</div>
-            <h3 class="card-item-title">Introduction to Agent Skills</h3>
-            <div class="card-item-subtitle">Certificate of Completion</div>
-            <p class="card-item-desc">
-              Fundamental principles of building intelligent, tool-augmented autonomous AI agents, multi-step problem solving, and agent system architectures.
-            </p>
-          </div>
+        <div class="credentials-grid">
+          <!-- Featured Education Card -->
+          <article class="edu-featured spotlight-card" data-reveal>
+            <div>
+              <div class="cert-top" style="justify-content: flex-start; gap: 12px;">
+                <span class="cert-issuer">Miva Open University &middot; Lagos, Nigeria</span>
+                <span class="cert-verified-pill">2022 &mdash; 2026 (Final Year)</span>
+              </div>
+              <h3 class="cert-title" style="font-size: 22px; margin-top: 8px;">Bachelor of Science (B.Sc.) in Cybersecurity</h3>
+              <p class="cert-desc">
+                Rigorous undergraduate curriculum focusing on network defense architectures, cryptographic protocols, operating systems internals, systems programming, and information security governance.
+              </p>
+            </div>
+            <div class="edu-coursework">
+              <span class="tech-tag">Network Security</span>
+              <span class="tech-tag">Cryptography &amp; Data Protection</span>
+              <span class="tech-tag">OS Architecture</span>
+              <span class="tech-tag">Systems Programming</span>
+              <span class="tech-tag">Computer Networks</span>
+              <span class="tech-tag">Information Assurance</span>
+            </div>
+          </article>
 
-          <!-- Cisco Networking Basics (Verified Credly) -->
-          <div class="card-item">
-            <div class="timeline-meta">CISCO NETWORKING ACADEMY &bull; NOV 2026</div>
-            <h3 class="card-item-title">Networking Basics</h3>
-            <div class="card-item-subtitle">Verified Digital Credential</div>
-            <p class="card-item-desc">
-              Network communication, Ethernet, IPv4/IPv6 addressing, routing, switching, and hardware router/client configuration.
-            </p>
-            <a href="https://www.credly.com/badges/9189e9dc-1a06-4270-9d5a-fbaf3edc66d2" target="_blank" rel="noopener" class="cred-link">
-              Verify Credly Badge &rarr;
+          <!-- Cert 1: Anthropic -->
+          <article class="cert-card spotlight-card" data-reveal>
+            <div>
+              <div class="cert-top">
+                <span class="cert-issuer">Anthropic</span>
+                <span class="cert-verified-pill">Certified</span>
+              </div>
+              <h3 class="cert-title">Introduction to Agent Skills</h3>
+              <p class="cert-desc">
+                Fundamental principles of building intelligent, tool-augmented autonomous AI agents, multi-step problem solving, and agent system architectures.
+              </p>
+            </div>
+          </article>
+
+          <!-- Cert 2: Cisco Networking Basics -->
+          <article class="cert-card spotlight-card" data-reveal data-reveal-delay="1">
+            <div>
+              <div class="cert-top">
+                <span class="cert-issuer">Cisco Networking Academy &middot; Nov 2026</span>
+                <span class="cert-verified-pill">Credly Verified</span>
+              </div>
+              <h3 class="cert-title">Networking Basics</h3>
+              <p class="cert-desc">
+                Network communication, Ethernet, IPv4/IPv6 addressing, routing, switching, and secure wireless router/client configuration.
+              </p>
+            </div>
+            <a href="https://www.credly.com/badges/9189e9dc-1a06-4270-9d5a-fbaf3edc66d2" target="_blank" rel="noopener" class="cert-link">
+              <span>Verify Credly Badge</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
             </a>
-          </div>
+          </article>
 
-          <!-- Cisco Cybersecurity (Verified Credly) -->
-          <div class="card-item">
-            <div class="timeline-meta">CISCO NETWORKING ACADEMY &bull; MAR 2026</div>
-            <h3 class="card-item-title">Introduction to Cybersecurity</h3>
-            <div class="card-item-subtitle">Verified Digital Credential</div>
-            <p class="card-item-desc">
-              Cyber threat landscape, attack vectors, confidentiality and integrity controls, and organizational defense principles.
-            </p>
-            <a href="https://www.credly.com/badges/da1a7020-d584-4398-8f28-42aa4ccdfed0" target="_blank" rel="noopener" class="cred-link">
-              Verify Credly Badge &rarr;
+          <!-- Cert 3: Cisco Intro to Cybersecurity -->
+          <article class="cert-card spotlight-card" data-reveal>
+            <div>
+              <div class="cert-top">
+                <span class="cert-issuer">Cisco Networking Academy &middot; Mar 2026</span>
+                <span class="cert-verified-pill">Credly Verified</span>
+              </div>
+              <h3 class="cert-title">Introduction to Cybersecurity</h3>
+              <p class="cert-desc">
+                Cyber threat landscape, common attack vectors, confidentiality and integrity controls, and organizational defense principles.
+              </p>
+            </div>
+            <a href="https://www.credly.com/badges/da1a7020-d584-4398-8f28-42aa4ccdfed0" target="_blank" rel="noopener" class="cert-link">
+              <span>Verify Credly Badge</span>
+              <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
             </a>
-          </div>
+          </article>
 
+          <!-- Cert 4: Cisco Operating Systems -->
+          <article class="cert-card spotlight-card" data-reveal data-reveal-delay="1">
+            <div>
+              <div class="cert-top">
+                <span class="cert-issuer">Cisco Networking Academy</span>
+                <span class="cert-verified-pill">Certified</span>
+              </div>
+              <h3 class="cert-title">Operating Systems Architecture</h3>
+              <p class="cert-desc">
+                Core operating system fundamentals including kernel structures, process scheduling, memory management, file systems, and system administration.
+              </p>
+            </div>
+          </article>
         </div>
       </div>
     </section>
 
+    <div class="section-divider"></div>
+
     <!-- Contact Section -->
-    <section class="contact-section" id="contact">
+    <section class="section-block" id="contact">
       <div class="container">
-        <div class="contact-box">
-          <div class="contact-text">
-            <h3>Get in Touch</h3>
-            <p>I am actively available for AI engineering, cybersecurity analyst, and IT infrastructure opportunities.</p>
+        <div class="contact-panel spotlight-card" data-reveal>
+          <div class="contact-copy">
+            <div class="section-eyebrow">05 &middot; Direct Contact</div>
+            <h2>Ready to build and secure together?</h2>
+            <p>
+              I am actively available for AI engineering, junior cybersecurity analyst, and IT infrastructure opportunities. Reach out directly or inspect my ATS-ready resume.
+            </p>
           </div>
-          <div class="contact-cta">
-            <a href="mailto:kamarudeenabubakar87@gmail.com" class="btn btn-primary">
-              Send Email
+          <div class="contact-actions">
+            <a href="mailto:kamarudeenabubakar87@gmail.com" class="btn btn-primary" data-magnetic>
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"/><polyline points="22,6 12,13 2,6"/></svg>
+              <span>Send Email</span>
             </a>
-            <a href="resume.html" class="btn btn-secondary">
-              View ATS Resume
+            <a href="resume.html" class="btn btn-secondary" data-magnetic>
+              <span>View ATS Resume</span>
             </a>
           </div>
         </div>
@@ -393,17 +739,20 @@
   <footer class="site-footer">
     <div class="container footer-inner">
       <div>
-        &copy; <span id="year">2026</span> Abubakar Olasunkanmi Kamarudeen.
+        &copy; <span id="year">2026</span> Abubakar Olasunkanmi Kamarudeen &middot; Lagos, Nigeria.
       </div>
-      <div style="display: flex; gap: 18px;">
+      <div class="footer-links">
         <a href="https://github.com/Olasunkanmi975" target="_blank" rel="noopener">GitHub</a>
         <a href="https://www.linkedin.com/in/abubakar-kamarudeen-91b06038a/" target="_blank" rel="noopener">LinkedIn</a>
         <a href="https://tryhackme.com/p/kamzentertainer" target="_blank" rel="noopener">TryHackMe</a>
-        <a href="resume.html">Resume</a>
+        <a href="resume.html">ATS Resume</a>
       </div>
     </div>
   </footer>
 
-  <script src="script.js"></script>
+  <!-- Modular Client Scripts (Deferred, Zero-Dependency) -->
+  <script defer src="js/canvas.js"></script>
+  <script defer src="js/interactions.js"></script>
+  <script defer src="script.js"></script>
 </body>
 </html>
