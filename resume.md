@@ -36,25 +36,25 @@ Analytical and versatile Final-Year B.Sc. Cybersecurity undergraduate at Miva Op
 
 ## KEY TECHNICAL PROJECTS
 
-### [Network Traffic & Packet Inspection Utility](https://github.com/Olasunkanmi975/cybersec-portfolio/blob/main/tools/packet_inspector.py)
+### [Network Traffic & Packet Inspection Utility](https://github.com/Olasunkanmi975/network-packet-inspector)
 *Python, Wireshark, Scapy, Linux*
 - Engineered a Python packet capture and parsing utility to inspect live TCP, UDP, and ICMP headers according to RFC 791 specifications.
 - Implemented protocol decoding to flag anomalous traffic signatures, malformed packets, and potential port scan activity.
 - Generated standard PCAP streams compatible with Wireshark for deep session reconstruction and network forensics.
 
-### [Cryptographic File Integrity & Hashing CLI](https://github.com/Olasunkanmi975/cybersec-portfolio/blob/main/tools/file_cipher.py)
+### [Cryptographic File Integrity & Hashing CLI](https://github.com/Olasunkanmi975/crypto-integrity-cli)
 *Python, AES-256, SHA-256, Hashlib*
 - Developed a command-line security utility providing AES-256 symmetric encryption and SHA-256 cryptographic integrity verification.
 - Applied PBKDF2 key derivation with randomized salting to mitigate brute-force and rainbow-table password attacks.
 - Built memory-efficient chunked hashing to audit large files and detect silent unauthorized tampering with clear exit codes.
 
-### [Multi-Threaded Port Scanner & Banner Grabber](https://github.com/Olasunkanmi975/cybersec-portfolio/blob/main/tools/port_scanner.py)
+### [Multi-Threaded Port Scanner & Banner Grabber](https://github.com/Olasunkanmi975/threaded-port-scanner)
 *Python, Sockets API, ThreadPoolExecutor*
 - Built a concurrent TCP socket scanner utilizing thread pools to probe 1,000+ ports across target hosts in seconds.
 - Implemented service banner grabbing across common ports (SSH, HTTP, FTP, MySQL, RDP) to identify exposed software versions.
 - Produced structured timestamped audit outputs for rapid exposure triage and vulnerability reporting.
 
-### [Hands-On Web Security & Exploitation Labs](https://tryhackme.com/p/kamzentertainer)
+### [Hands-On Web Security & Exploitation Labs](https://github.com/Olasunkanmi975/web-security-owasp-labs)
 *TryHackMe, Burp Suite, OWASP Top 10, Kali Linux*
 - Executed guided offensive and defensive lab assessments targeting SQL Injection, Cross-Site Scripting (XSS), and Broken Access Control.
 - Inspected HTTP request/response lifecycles via Burp Suite and documented input validation and secure hardening controls.
