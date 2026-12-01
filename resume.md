@@ -1,12 +1,12 @@
 # Abubakar Olasunkanmi Kamarudeen
 **Cybersecurity Finalist | AI Engineer | IT Support Specialist**  
 Lagos, Nigeria | kamarudeenabubakar87@gmail.com  
-[LinkedIn](https://www.linkedin.com/in/abubakar-kamarudeen-91b06038a/) | [GitHub](https://github.com/Olasunkanmi975) | [TryHackMe](https://tryhackme.com/p/kamzentertainer)
+[Portfolio](https://cybersec-portfolio.vercel.app) | [LinkedIn](https://www.linkedin.com/in/abubakar-kamarudeen-91b06038a/) | [GitHub](https://github.com/Olasunkanmi975) | [TryHackMe](https://tryhackme.com/p/kamzentertainer)
 
 ---
 
 ## PROFESSIONAL SUMMARY
-Analytical and versatile Final-Year Cybersecurity undergraduate at Miva Open University with practical technical experience as an AI Engineer and IT Support Specialist. Demonstrated track record in network traffic analysis, vulnerability assessment, Linux administration, and autonomous agent engineering. Holds verified Cisco Networking Academy credentials in Networking Basics, Cybersecurity, and Anthropic Agent Skills. Experienced in solving practical offensive and defensive challenges via TryHackMe labs and engineering socket-based security tools in Python.
+Analytical and versatile Final-Year B.Sc. Cybersecurity undergraduate at Miva Open University with active technical experience as an AI Engineer and IT Support Specialist. Proven proficiency in network traffic analysis, vulnerability assessment, Linux systems administration, and Python-driven security and agentic automation. Holds verified Cisco Networking Academy credentials (Networking Basics, Introduction to Cybersecurity, Operating Systems Architecture) alongside Anthropic's *Introduction to Agent Skills* certification. Actively sharpens offensive and defensive tradecraft on TryHackMe and engineers practical socket, packet inspection, and cryptographic verification tools in Python.
 
 ---
 
@@ -14,58 +14,63 @@ Analytical and versatile Final-Year Cybersecurity undergraduate at Miva Open Uni
 
 ### AI Engineer
 *Autonomous Systems & Agent Engineering* | **Present / Ongoing**
-- Architecting and evaluating agentic AI workflows, tool augmentation, and task orchestration pipelines.
-- Implementing Python-driven integration scripts to automate multi-step diagnostic and data-processing tasks.
-- Certified in Anthropic's *Introduction to Agent Skills*, applying best practices for robust prompting and context design.
+- Architecting and evaluating agentic AI workflows, tool augmentation, and multi-step task orchestration pipelines.
+- Implementing Python-driven integration scripts to automate diagnostic routines, structured data processing, and operational workflows.
+- Applying Anthropic's *Introduction to Agent Skills* standards for deterministic tool use, context management, and reliable agent execution.
 
 ### IT Support Specialist
 *Enterprise IT & Infrastructure Support* | **Technical Operations**
-- Diagnosing and resolving workstation hardware, operating system anomalies (Linux & Windows), and client connectivity issues.
-- Configuring local network peripherals, DHCP reservations, DNS settings, and verifying router/switch access controls.
-- Enforcing security hygiene, account access privileges, and routine data integrity verification.
+- Diagnosing and resolving workstation hardware faults, Linux and Windows operating system anomalies, and client network connectivity issues.
+- Configuring local network peripherals, DHCP reservations, DNS resolution, and verifying router/switch access controls.
+- Enforcing endpoint security hygiene, least-privilege account access controls, and routine file integrity verification.
 
 ---
 
 ## TECHNICAL SKILLS
-- **Security & Analysis:** Network Protocol Analysis, Wireshark, Web Security (OWASP Top 10), Cryptography (AES, RSA, SHA), Vulnerability Assessment, Threat Modeling.
-- **AI & Programming:** Python, AI Agents & Skills, Bash Shell Scripting, Git & GitHub, REST APIs, HTML5/CSS3/JavaScript.
-- **Systems & IT Infrastructure:** Linux (Kali, Ubuntu, Debian), IT Support & Diagnostics, Docker Containers, OS Internals.
-- **Networking:** TCP/IP Suite, DNS, DHCP, Subnetting, Routing & Switching Fundamentals, OSI Architecture.
+- **Cybersecurity & Analysis:** Network Protocol Analysis, Wireshark, Web Security (OWASP Top 10), Burp Suite, Cryptography (AES-256, RSA, SHA-256), Vulnerability Assessment, Threat Modeling, Network Reconnaissance.
+- **AI & Programming:** Python, AI Agents & Skills, Socket Programming, Bash & Shell Scripting, Git & GitHub, REST APIs, HTML5, CSS3, JavaScript.
+- **Systems & Infrastructure:** Linux (Kali, Ubuntu, Debian), IT Support & Diagnostics, Docker Containerization, Operating Systems Internals, Virtualization.
+- **Networking Protocols:** TCP/IP Suite, DNS, DHCP, IPv4/IPv6 Subnetting, Routing & Switching Fundamentals, OSI Architecture, Packet Forensics.
+
+---
+
+## KEY TECHNICAL PROJECTS
+
+### [Network Traffic & Packet Inspection Utility](https://github.com/Olasunkanmi975/cybersec-portfolio/blob/main/tools/packet_inspector.py)
+*Python, Wireshark, Scapy, Linux*
+- Engineered a Python packet capture and parsing utility to inspect live TCP, UDP, and ICMP headers according to RFC 791 specifications.
+- Implemented protocol decoding to flag anomalous traffic signatures, malformed packets, and potential port scan activity.
+- Generated standard PCAP streams compatible with Wireshark for deep session reconstruction and network forensics.
+
+### [Cryptographic File Integrity & Hashing CLI](https://github.com/Olasunkanmi975/cybersec-portfolio/blob/main/tools/file_cipher.py)
+*Python, AES-256, SHA-256, Hashlib*
+- Developed a command-line security utility providing AES-256 symmetric encryption and SHA-256 cryptographic integrity verification.
+- Applied PBKDF2 key derivation with randomized salting to mitigate brute-force and rainbow-table password attacks.
+- Built memory-efficient chunked hashing to audit large files and detect silent unauthorized tampering with clear exit codes.
+
+### [Multi-Threaded Port Scanner & Banner Grabber](https://github.com/Olasunkanmi975/cybersec-portfolio/blob/main/tools/port_scanner.py)
+*Python, Sockets API, ThreadPoolExecutor*
+- Built a concurrent TCP socket scanner utilizing thread pools to probe 1,000+ ports across target hosts in seconds.
+- Implemented service banner grabbing across common ports (SSH, HTTP, FTP, MySQL, RDP) to identify exposed software versions.
+- Produced structured timestamped audit outputs for rapid exposure triage and vulnerability reporting.
+
+### [Hands-On Web Security & Exploitation Labs](https://tryhackme.com/p/kamzentertainer)
+*TryHackMe, Burp Suite, OWASP Top 10, Kali Linux*
+- Executed guided offensive and defensive lab assessments targeting SQL Injection, Cross-Site Scripting (XSS), and Broken Access Control.
+- Inspected HTTP request/response lifecycles via Burp Suite and documented input validation and secure hardening controls.
 
 ---
 
 ## EDUCATION
 **Miva Open University** — Lagos, Nigeria  
 *Bachelor of Science (B.Sc.) in Cybersecurity* — **Final Year** (Expected 2026)  
-- **Relevant Coursework:** Network Security, Operating Systems Architecture, Cryptography & Data Protection, Systems Programming, Computer Networks, Information Assurance.
+- **Relevant Coursework:** Network Security, Cryptography & Data Protection, Operating Systems Architecture, Systems Programming, Computer Networks, Information Assurance.
 
 ---
 
-## CERTIFICATIONS & PROFESSIONAL CREDENTIALS
+## CERTIFICATIONS & VERIFIED CREDENTIALS
 - **Anthropic:** Introduction to Agent Skills — *Certificate of Completion*
-- **Cisco Networking Academy:** Networking Basics — *Verified Credly Credential (Nov 2026)*
-- **Cisco Networking Academy:** Introduction to Cybersecurity — *Verified Credly Credential (Mar 2026)*
+- **Cisco Networking Academy:** Networking Basics (Nov 2026) — [Verify Credly Badge](https://www.credly.com/badges/9189e9dc-1a06-4270-9d5a-fbaf3edc66d2)
+- **Cisco Networking Academy:** Introduction to Cybersecurity (Mar 2026) — [Verify Credly Badge](https://www.credly.com/badges/da1a7020-d584-4398-8f28-42aa4ccdfed0)
 - **Cisco Networking Academy:** Operating Systems Architecture — *Certified*
-- **TryHackMe:** Active Cyber Labs Practitioner — *Hands-on labs covering Network Security, Web Exploitation, and Linux Privilege Escalation.*
-
----
-
-## KEY TECHNICAL PROJECTS
-
-### Network Traffic & Packet Inspection Utility
-*Python, Wireshark, Scapy, Linux*
-- Engineered a Python-based packet capture tool to monitor incoming and outgoing TCP, UDP, and ICMP packets in real time.
-- Decoded packet headers to identify anomalous traffic signatures, malformed packets, and unauthorized port scan activity.
-- Exported stream captures for in-depth protocol analysis and session reconstruction within Wireshark.
-
-### Cryptographic File Integrity & Hashing CLI
-*Python, Cryptography (AES-256), SHA-256*
-- Developed a command-line tool providing symmetric encryption (AES-256-CBC) and integrity verification (SHA-256).
-- Implemented PBKDF2 key derivation with cryptographically secure random salts to guard against dictionary attacks.
-- Provided memory-efficient chunked hashing to verify file integrity and detect silent unauthorized modifications.
-
-### Multi-Threaded Port Scanner & Banner Grabber
-*Python, Sockets API, Concurrency*
-- Built an asynchronous socket-based port scanner capable of scanning 1,000+ ports across target hosts in seconds.
-- Implemented service banner-grabbing to identify running services (SSH, HTTP, FTP, MySQL) and potential vulnerabilities.
-- Structured scan outputs into clean, machine-readable audit reports.
+- **TryHackMe:** Active Practical Labs (Network Security, Web Exploitation, Linux Privilege Escalation) — [Profile](https://tryhackme.com/p/kamzentertainer)
