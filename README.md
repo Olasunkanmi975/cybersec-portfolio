@@ -1,13 +1,13 @@
 # Abubakar Olasunkanmi Kamarudeen - Cybersecurity & Software Portfolio
 
-[![Deployed on Vercel](https://img.shields.io/badge/Deployment-Live%20on%20Vercel-black?style=for-the-badge&logo=vercel)](https://cybersec-portfolio.vercel.app)
+[![Deployed on Vercel](https://img.shields.io/badge/Deployment-Live%20on%20Vercel-black?style=for-the-badge&logo=vercel)](https://cybersec-portfolio-olive.vercel.app)
 [![GitHub Repository](https://img.shields.io/badge/GitHub-cybersec--portfolio-181717?style=for-the-badge&logo=github)](https://github.com/Olasunkanmi975/cybersec-portfolio)
 
 > **Executive Portfolio Website & ATS-Optimized Resume**  
 > Abubakar Olasunkanmi Kamarudeen — Final Year Cybersecurity Student at Miva Open University, AI Engineer, and IT Support Specialist based in Lagos, Nigeria.
 
-🌐 **Live Website**: [https://cybersec-portfolio.vercel.app](https://cybersec-portfolio.vercel.app)  
-📄 **ATS Resume**: [https://cybersec-portfolio.vercel.app/resume.html](https://cybersec-portfolio.vercel.app/resume.html)
+🌐 **Live Website**: [https://cybersec-portfolio-olive.vercel.app](https://cybersec-portfolio-olive.vercel.app)  
+📄 **ATS Resume**: [https://cybersec-portfolio-olive.vercel.app/resume.html](https://cybersec-portfolio-olive.vercel.app/resume.html)
 
 ---
 

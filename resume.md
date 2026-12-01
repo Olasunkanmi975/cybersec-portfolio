@@ -1,7 +1,7 @@
 # Abubakar Olasunkanmi Kamarudeen
 **Cybersecurity Finalist | AI Engineer | IT Support Specialist**  
 Lagos, Nigeria | kamarudeenabubakar87@gmail.com  
-[Portfolio](https://cybersec-portfolio.vercel.app) | [LinkedIn](https://www.linkedin.com/in/abubakar-kamarudeen-91b06038a/) | [GitHub](https://github.com/Olasunkanmi975) | [TryHackMe](https://tryhackme.com/p/kamzentertainer)
+[Portfolio](https://cybersec-portfolio-olive.vercel.app) | [LinkedIn](https://www.linkedin.com/in/abubakar-kamarudeen-91b06038a/) | [GitHub](https://github.com/Olasunkanmi975) | [TryHackMe](https://tryhackme.com/p/kamzentertainer)
 
 ---
 
