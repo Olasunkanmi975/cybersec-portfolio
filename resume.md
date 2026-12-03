@@ -10,7 +10,13 @@ Analytical and versatile Final-Year B.Sc. Cybersecurity undergraduate at Miva Op
 
 ---
 
-## PROFESSIONAL EXPERIENCE
+## WORK EXPERIENCE
+
+### Cybersecurity Intern (SIWES)
+*Relan Consult — Cybersecurity Department (Industrial Training / Internship)* | **June 2026 – November 2026**
+- Built practical grounding in cybersecurity fundamentals, network security principles, and organizational security best practices.
+- Developed awareness of vulnerabilities, security risks, and how organizations protect digital systems and information.
+- Strengthened technical problem-solving, security awareness, and familiarity with professional workplace workflows.
 
 ### AI Engineer
 *Autonomous Systems & Agent Engineering* | **Present / Ongoing**

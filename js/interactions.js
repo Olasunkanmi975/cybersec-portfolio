@@ -48,6 +48,17 @@
       return;
     }
 
+    function revealInViewport() {
+      const vh = window.innerHeight || document.documentElement.clientHeight;
+      items.forEach((el) => {
+        if (el.classList.contains('is-visible')) return;
+        const rect = el.getBoundingClientRect();
+        if (rect.top < vh + 60 && rect.bottom > -40) {
+          el.classList.add('is-visible');
+        }
+      });
+    }
+
     const observer = new IntersectionObserver((entries, obs) => {
       entries.forEach((entry) => {
         if (entry.isIntersecting) {
@@ -56,11 +67,14 @@
         }
       });
     }, {
-      threshold: 0.08,
-      rootMargin: '0px 0px -36px 0px'
+      threshold: 0.01,
+      rootMargin: '0px 0px 60px 0px'
     });
 
     items.forEach((el) => observer.observe(el));
+    revealInViewport();
+    window.addEventListener('scroll', revealInViewport, { passive: true });
+    window.addEventListener('hashchange', () => window.setTimeout(revealInViewport, 50));
   }
 
   function initNavigation() {
