@@ -96,6 +96,9 @@
                 <span>View ATS Resume</span>
                 <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="5" y1="12" x2="19" y2="12"/><polyline points="12 5 19 12 12 19"/></svg>
               </a>
+              <a href="ai-demo.html" class="btn btn-secondary" data-magnetic>
+                <span>Live AI Demo</span>
+              </a>
               <a href="#projects" class="btn btn-secondary" data-magnetic>
                 <span>Explore Projects</span>
               </a>
@@ -263,16 +266,16 @@
               <div class="exp-icon" aria-hidden="true">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2a4 4 0 0 1 4 4v2a4 4 0 0 1-8 0V6a4 4 0 0 1 4-4z"/><path d="M18 14a6 6 0 0 1-12 0"/><line x1="12" y1="20" x2="12" y2="22"/><line x1="4" y1="12" x2="2" y2="12"/><line x1="22" y1="12" x2="20" y2="12"/></svg>
               </div>
-              <span class="exp-period">Present / Ongoing</span>
+              <span class="exp-period">January 2026 &mdash; Present</span>
             </div>
             <div>
-              <h3 class="exp-title">AI Engineer</h3>
-              <div class="exp-company">Autonomous Systems &amp; Agent Engineering</div>
+              <h3 class="exp-title">Independent AI &amp; Prompt Engineer</h3>
+              <div class="exp-company">Independent / Self-Directed &middot; Claude &amp; Agent Skills</div>
             </div>
             <ul class="exp-bullets">
-              <li>Architecting and evaluating agentic AI workflows, tool augmentation, and task orchestration pipelines.</li>
-              <li>Implementing Python-driven integration scripts to automate multi-step diagnostic and data-processing tasks.</li>
-              <li>Certified in Anthropic&rsquo;s <em>Introduction to Agent Skills</em>, applying best practices for robust prompting and context design.</li>
+              <li>Designing structured prompts, system instructions, and deterministic JSON-schema tool definitions for Claude workflows.</li>
+              <li>Built and evaluated open-source Hybrid RAG (BM25 + cosine RRF) and LLM Agent evaluation benchmarks in Python with automated CI gates.</li>
+              <li>Certified in Anthropic&rsquo;s <em>Introduction to Agent Skills</em>, focusing on reliable tool routing, context hygiene, and prompt-injection defense.</li>
             </ul>
           </article>
 
@@ -282,11 +285,11 @@
               <div class="exp-icon emerald" aria-hidden="true">
                 <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="3" width="20" height="14" rx="2" ry="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
               </div>
-              <span class="exp-period">Technical Operations</span>
+              <span class="exp-period">January 2026 &mdash; Present</span>
             </div>
             <div>
-              <h3 class="exp-title">IT Support Specialist</h3>
-              <div class="exp-company">Enterprise IT &amp; Infrastructure Support</div>
+              <h3 class="exp-title">IT Support Technician</h3>
+              <div class="exp-company">Freelance &middot; Systems &amp; Network Support</div>
             </div>
             <ul class="exp-bullets">
               <li>Troubleshooting workstation hardware, operating system anomalies (Linux &amp; Windows), and client connectivity issues.</li>
@@ -306,16 +309,138 @@
         <div class="section-header" data-reveal>
           <div>
             <div class="section-eyebrow">02 &middot; Selected Engineering</div>
-            <h2 class="section-title">Featured Security &amp; Tooling Work</h2>
+            <h2 class="section-title">Featured AI &amp; Security Engineering</h2>
           </div>
           <p class="section-subtitle">
-            Python defensive utilities, RFC-compliant packet inspection, cryptographic integrity tools, and offensive security labs.
+            End-to-end RAG pipelines, Claude agent evaluation benchmarks, RFC-compliant packet inspection, cryptography, and OWASP labs.
           </p>
         </div>
 
         <div class="bento-grid">
 
-          <!-- Project 1: Featured 7-Column Bento Card -->
+          <!-- AI Project 1: Featured 7-Column Bento Card (Hybrid RAG API) -->
+          <article class="bento-card bento-span-7 spotlight-card" data-reveal>
+            <div class="bento-visual">
+              <span class="bento-badge-float">Applied AI &middot; Hybrid RAG + FastAPI</span>
+              <!-- Bespoke Inline SVG: Hybrid BM25 + Vector RRF Architecture -->
+              <svg viewBox="0 0 600 188" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <defs>
+                  <linearGradient id="rag-grad" x1="0" y1="0" x2="600" y2="188" gradientUnits="userSpaceOnUse">
+                    <stop offset="0%" stop-color="#38BDF8" stop-opacity="0.18"/>
+                    <stop offset="100%" stop-color="#10B981" stop-opacity="0.06"/>
+                  </linearGradient>
+                </defs>
+                <rect width="600" height="188" fill="url(#rag-grad)"/>
+                <path d="M 156 98 H 204 M 332 72 H 380 M 332 124 H 380 M 446 98 H 474" stroke="rgba(56,189,248,0.45)" stroke-width="1.3"/>
+                <rect x="34" y="68" width="122" height="60" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.14)"/>
+                <text x="48" y="92" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">CHUNKED CORPUS</text>
+                <text x="48" y="110" fill="#F8FAFC" font-family="JetBrains Mono, monospace" font-size="11">Overlap Window</text>
+                <rect x="204" y="48" width="128" height="44" rx="8" fill="rgba(56,189,248,0.1)" stroke="rgba(56,189,248,0.4)"/>
+                <text x="218" y="74" fill="#38BDF8" font-family="JetBrains Mono, monospace" font-size="10.5">BM25 Lexical</text>
+                <rect x="204" y="102" width="128" height="44" rx="8" fill="rgba(129,140,248,0.1)" stroke="rgba(129,140,248,0.4)"/>
+                <text x="218" y="128" fill="#A5B4FC" font-family="JetBrains Mono, monospace" font-size="10.5">Vector Cosine</text>
+                <rect x="380" y="68" width="66" height="60" rx="10" fill="rgba(16,185,129,0.12)" stroke="rgba(16,185,129,0.45)"/>
+                <text x="398" y="102" fill="#34D399" font-family="JetBrains Mono, monospace" font-size="11">RRF</text>
+                <rect x="474" y="68" width="96" height="60" rx="10" fill="rgba(255,255,255,0.04)" stroke="rgba(56,189,248,0.35)"/>
+                <text x="486" y="92" fill="#38BDF8" font-family="JetBrains Mono, monospace" font-size="10">CLAUDE API</text>
+                <text x="486" y="110" fill="#34D399" font-family="JetBrains Mono, monospace" font-size="10">100% R@3</text>
+              </svg>
+            </div>
+
+            <div class="bento-body">
+              <h3 class="bento-title">Hybrid RAG &amp; Document Q&amp;A API</h3>
+              <p class="bento-desc">
+                End-to-end Retrieval-Augmented Generation engine combining Okapi BM25 lexical search and L2-normalized vector cosine similarity via Reciprocal Rank Fusion, served through FastAPI with pluggable Anthropic Claude synthesis.
+              </p>
+              <ul class="bento-points">
+                <li>Achieved <strong>100% Recall@1, 100% Recall@3, and 1.000 MRR</strong> across a 12-query AI &amp; Security evaluation dataset with inline <code>[doc_id]</code> citations.</li>
+                <li>Exposes REST endpoints (<code>/ingest</code>, <code>/query</code>, <code>/evaluate</code>, <code>/health</code>) with Pydantic validation, Dockerfile, and GitHub Actions CI.</li>
+                <li>Supports live Anthropic Claude Messages API synthesis alongside deterministic offline grounded fallback.</li>
+              </ul>
+
+              <div class="bento-footer">
+                <div class="tag-cloud">
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">Hybrid RAG</span>
+                  <span class="tech-tag">FastAPI</span>
+                  <span class="tech-tag">Anthropic Claude</span>
+                  <span class="tech-tag">BM25 + RRF</span>
+                </div>
+                <div style="display: flex; align-items: center; flex-wrap: wrap; gap: 18px;">
+                  <a href="ai-demo.html" class="bento-link" style="color: var(--accent-cyan);">
+                    <span>Launch Live Demo</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                  </a>
+                  <a href="https://github.com/Olasunkanmi975/hybrid-rag-api" target="_blank" rel="noopener" class="bento-link">
+                    <span>View Source on GitHub</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- AI Project 2: 5-Column Bento Card (LLM Agent Eval Suite) -->
+          <article class="bento-card bento-span-5 spotlight-card" data-reveal data-reveal-delay="1">
+            <div class="bento-visual">
+              <span class="bento-badge-float">Agent Skills &middot; Eval Suite</span>
+              <!-- Bespoke Inline SVG: Agent Tool-Use & Guardrail Evaluation -->
+              <svg viewBox="0 0 420 188" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
+                <defs>
+                  <radialGradient id="agent-eval-glow" cx="50%" cy="52%" r="55%">
+                    <stop offset="0%" stop-color="#818CF8" stop-opacity="0.22"/>
+                    <stop offset="100%" stop-color="#0A0A0C" stop-opacity="0"/>
+                  </radialGradient>
+                </defs>
+                <rect width="420" height="188" fill="url(#agent-eval-glow)"/>
+                <path d="M 136 96 H 176 M 284 72 H 312 M 284 120 H 312" stroke="rgba(129,140,248,0.45)" stroke-width="1.3"/>
+                <rect x="28" y="68" width="108" height="56" rx="10" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.14)"/>
+                <text x="40" y="92" fill="#9CA3AF" font-family="JetBrains Mono, monospace" font-size="10">12 JSONL</text>
+                <text x="40" y="110" fill="#F8FAFC" font-family="JetBrains Mono, monospace" font-size="10.5">Benchmarks</text>
+                <rect x="176" y="54" width="108" height="84" rx="12" fill="rgba(129,140,248,0.12)" stroke="rgba(129,140,248,0.45)"/>
+                <text x="190" y="82" fill="#A5B4FC" font-family="JetBrains Mono, monospace" font-size="10">AGENT EVAL</text>
+                <text x="190" y="100" fill="#F8FAFC" font-family="JetBrains Mono, monospace" font-size="10.5">JSON Schema</text>
+                <text x="190" y="118" fill="#34D399" font-family="JetBrains Mono, monospace" font-size="10">PASS@1: 100%</text>
+                <rect x="312" y="54" width="84" height="34" rx="7" fill="rgba(16,185,129,0.1)" stroke="rgba(16,185,129,0.38)"/>
+                <text x="322" y="75" fill="#34D399" font-family="JetBrains Mono, monospace" font-size="10">9/9 Tools</text>
+                <rect x="312" y="104" width="84" height="34" rx="7" fill="rgba(239,68,68,0.1)" stroke="rgba(239,68,68,0.38)"/>
+                <text x="320" y="125" fill="#F87171" font-family="JetBrains Mono, monospace" font-size="10">3/3 Refused</text>
+              </svg>
+            </div>
+
+            <div class="bento-body">
+              <h3 class="bento-title">LLM Agent Tool-Use &amp; Evaluation Suite</h3>
+              <p class="bento-desc">
+                Automated evaluation framework modeled after Anthropic Agent Skills to grade Claude / LLM tool selection accuracy, strict JSON-schema compliance, and adversarial prompt-injection refusal.
+              </p>
+              <ul class="bento-points">
+                <li>Grades 12 structured JSONL tasks covering 4 typed security tools and 3 prompt-injection override tests with CI pass-rate gates.</li>
+                <li>Includes a pluggable Claude Messages API tool-use adapter alongside a deterministic offline skill router.</li>
+                <li>Exports Markdown scorecards and structured JSON evaluation reports automatically in CI.</li>
+              </ul>
+
+              <div class="bento-footer">
+                <div class="tag-cloud">
+                  <span class="tech-tag">Python</span>
+                  <span class="tech-tag">Claude Tool Use</span>
+                  <span class="tech-tag">JSON Schema</span>
+                  <span class="tech-tag">Prompt Security</span>
+                </div>
+                <div style="display: flex; align-items: center; flex-wrap: wrap; gap: 18px;">
+                  <a href="ai-demo.html" class="bento-link" style="color: var(--accent-cyan);">
+                    <span>Run Live Benchmark</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                  </a>
+                  <a href="https://github.com/Olasunkanmi975/llm-agent-eval-suite" target="_blank" rel="noopener" class="bento-link">
+                    <span>View Source on GitHub</span>
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="7" y1="17" x2="17" y2="7"/><polyline points="7 7 17 7 17 17"/></svg>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </article>
+
+          <!-- Project 3: Featured 7-Column Bento Card (Packet Inspector) -->
           <article class="bento-card bento-span-7 spotlight-card" data-reveal>
             <div class="bento-visual">
               <span class="bento-badge-float">Security Analysis &middot; RFC 791</span>
@@ -613,12 +738,12 @@
             </div>
             <div class="skill-pills">
               <span class="skill-pill">Python</span>
-              <span class="skill-pill">AI Agents &amp; Skills</span>
-              <span class="skill-pill">Bash &amp; Shell Scripting</span>
-              <span class="skill-pill">Git &amp; GitHub</span>
-              <span class="skill-pill">REST APIs</span>
-              <span class="skill-pill">Socket Programming</span>
-              <span class="skill-pill">JavaScript / Web</span>
+              <span class="skill-pill">Claude &amp; Prompt Engineering</span>
+              <span class="skill-pill">Anthropic Agent Skills</span>
+              <span class="skill-pill">Hybrid RAG (BM25 + RRF)</span>
+              <span class="skill-pill">LLM Evaluation &amp; Guardrails</span>
+              <span class="skill-pill">FastAPI &amp; JSON Schema</span>
+              <span class="skill-pill">Git &amp; GitHub Actions</span>
             </div>
           </div>
 

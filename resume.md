@@ -18,14 +18,14 @@ Analytical and versatile Final-Year B.Sc. Cybersecurity undergraduate at Miva Op
 - Developed awareness of vulnerabilities, security risks, and how organizations protect digital systems and information.
 - Strengthened technical problem-solving, security awareness, and familiarity with professional workplace workflows.
 
-### AI Engineer
-*Autonomous Systems & Agent Engineering* | **Present / Ongoing**
-- Architecting and evaluating agentic AI workflows, tool augmentation, and multi-step task orchestration pipelines.
-- Implementing Python-driven integration scripts to automate diagnostic routines, structured data processing, and operational workflows.
-- Applying Anthropic's *Introduction to Agent Skills* standards for deterministic tool use, context management, and reliable agent execution.
+### Independent AI & Prompt Engineer
+*Independent / Self-Directed — Claude & Agent Skills* | **January 2026 – Present**
+- Designing structured prompts, system instructions, and deterministic JSON-schema tool workflows using Claude and Anthropic Agent Skills.
+- Built open-source Python Hybrid RAG (BM25 + cosine RRF) and LLM Agent evaluation benchmarks verified via GitHub Actions CI.
+- Evaluating tool-selection accuracy, retrieval ranking (Recall@K, MRR), and adversarial prompt-injection resistance.
 
-### IT Support Specialist
-*Enterprise IT & Infrastructure Support* | **Technical Operations**
+### IT Support Technician
+*Freelance — Systems & Network Support* | **January 2026 – Present**
 - Diagnosing and resolving workstation hardware faults, Linux and Windows operating system anomalies, and client network connectivity issues.
 - Configuring local network peripherals, DHCP reservations, DNS resolution, and verifying router/switch access controls.
 - Enforcing endpoint security hygiene, least-privilege account access controls, and routine file integrity verification.
@@ -41,6 +41,16 @@ Analytical and versatile Final-Year B.Sc. Cybersecurity undergraduate at Miva Op
 ---
 
 ## KEY TECHNICAL PROJECTS
+
+### [Hybrid RAG & Document Q&A API](https://github.com/Olasunkanmi975/hybrid-rag-api)
+*Python, FastAPI, Anthropic Claude, BM25 + Cosine RRF*
+- Built an end-to-end Hybrid Retrieval-Augmented Generation service fusing Okapi BM25 lexical search and normalized vector cosine similarity via Reciprocal Rank Fusion.
+- Achieved 100% Recall@1, 100% Recall@3, and 1.000 MRR on a 12-query curated AI & Security evaluation dataset with inline citations and FastAPI endpoints.
+
+### [LLM Agent Tool-Use & Evaluation Suite](https://github.com/Olasunkanmi975/llm-agent-eval-suite)
+*Python, Claude Tool Use, JSON Schema, Prompt Security*
+- Engineered an automated evaluation benchmark for Claude / Anthropic Agent Skills grading tool selection accuracy, strict JSON-schema compliance, and prompt-injection defense across 12 JSONL cases.
+- Implemented pluggable Claude Messages API tool-use and deterministic baseline runners exporting Markdown scorecards and CI pass-rate quality gates.
 
 ### [Network Traffic & Packet Inspection Utility](https://github.com/Olasunkanmi975/network-packet-inspector)
 *Python, Wireshark, Scapy, Linux*
