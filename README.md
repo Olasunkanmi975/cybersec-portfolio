@@ -17,9 +17,9 @@
 - **ATS-Optimized Resume (`resume.html` & `resume.md`)**: Single/two-page clean layout structured for seamless parsing by Applicant Tracking Systems (Workday, Greenhouse, Lever).
 - **Verified Credentials & Certifications**:
   - Anthropic: *Introduction to Agent Skills*
+  - Cisco Networking Academy: *Operating Systems Basics* (Verified on Credly + Certificate PDF)
   - Cisco Networking Academy: *Networking Basics* (Verified on Credly)
   - Cisco Networking Academy: *Introduction to Cybersecurity* (Verified on Credly)
-  - Cisco Networking Academy: *Operating Systems Architecture*
   - TryHackMe: *Active Practical Cyber Labs*
 - **Practical Security Tools (`/tools`)**: Working Python security scripts included directly in the repository:
   - [Multi-Threaded Port Scanner](tools/port_scanner.py) — Concurrent TCP socket scanning and service banner grabbing.
@@ -37,7 +37,9 @@ cybersec-portfolio/
 ├── resume.html           # Print-ready ATS resume
 ├── resume.md             # Plain-text markdown ATS resume
 ├── assets/
-│   └── avatar.jpg        # Professional headshot portrait
+│   ├── avatar.jpg        # Professional headshot portrait
+│   └── certificates/
+│       └── operating-systems-basics.pdf # Cisco Networking Academy certificate
 ├── styles.css            # Minimalist dark theme styles
 ├── script.js             # Interaction logic & clipboard feedback
 ├── vercel.json           # Vercel deployment & security header rules

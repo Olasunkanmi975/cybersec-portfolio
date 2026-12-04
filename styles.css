@@ -1227,6 +1227,14 @@ button {
   line-height: 1.62;
 }
 
+.cert-actions {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 8px 18px;
+  margin-top: 6px;
+}
+
 .cert-link {
   display: inline-flex;
   align-items: center;
@@ -1239,9 +1247,21 @@ button {
   transition: gap var(--transition-fast), color var(--transition-fast);
 }
 
+.cert-actions .cert-link {
+  margin-top: 0;
+}
+
 .cert-link:hover {
   gap: 9px;
   color: #7DD3FC;
+}
+
+.cert-link-secondary {
+  color: var(--text-secondary);
+}
+
+.cert-link-secondary:hover {
+  color: var(--text-primary);
 }
 
 /* ==========================================================================

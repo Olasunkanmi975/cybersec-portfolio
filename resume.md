@@ -6,7 +6,7 @@ Lagos, Nigeria | kamarudeenabubakar87@gmail.com
 ---
 
 ## PROFESSIONAL SUMMARY
-Analytical and versatile Final-Year B.Sc. Cybersecurity undergraduate at Miva Open University with active technical experience as an AI Engineer and IT Support Specialist. Proven proficiency in network traffic analysis, vulnerability assessment, Linux systems administration, and Python-driven security and agentic automation. Holds verified Cisco Networking Academy credentials (Networking Basics, Introduction to Cybersecurity, Operating Systems Architecture) alongside Anthropic's *Introduction to Agent Skills* certification. Actively sharpens offensive and defensive tradecraft on TryHackMe and engineers practical socket, packet inspection, and cryptographic verification tools in Python.
+Analytical and versatile Final-Year B.Sc. Cybersecurity undergraduate at Miva Open University with active technical experience as an AI Engineer and IT Support Specialist. Proven proficiency in network traffic analysis, vulnerability assessment, Linux systems administration, and Python-driven security and agentic automation. Holds verified Cisco Networking Academy credentials (Operating Systems Basics, Networking Basics, Introduction to Cybersecurity) alongside Anthropic's *Introduction to Agent Skills* certification. Actively sharpens offensive and defensive tradecraft on TryHackMe and engineers practical socket, packet inspection, and cryptographic verification tools in Python.
 
 ---
 
@@ -86,7 +86,7 @@ Analytical and versatile Final-Year B.Sc. Cybersecurity undergraduate at Miva Op
 
 ## CERTIFICATIONS & VERIFIED CREDENTIALS
 - **Anthropic:** Introduction to Agent Skills — *Certificate of Completion*
+- **Cisco Networking Academy:** Operating Systems Basics (Dec 2026) — [Verify Credly Badge](https://www.credly.com/badges/844e3cf4-bc11-432b-bbaf-f10a04060973) | [Certificate PDF](assets/certificates/operating-systems-basics.pdf)
 - **Cisco Networking Academy:** Networking Basics (Nov 2026) — [Verify Credly Badge](https://www.credly.com/badges/9189e9dc-1a06-4270-9d5a-fbaf3edc66d2)
 - **Cisco Networking Academy:** Introduction to Cybersecurity (Mar 2026) — [Verify Credly Badge](https://www.credly.com/badges/da1a7020-d584-4398-8f28-42aa4ccdfed0)
-- **Cisco Networking Academy:** Operating Systems Architecture — *Certified*
 - **TryHackMe:** Active Practical Labs (Network Security, Web Exploitation, Linux Privilege Escalation) — [Profile](https://tryhackme.com/p/kamzentertainer)
